@@ -106,27 +106,39 @@ var RESUME_URL = 'assets/Balraj-S-Resume.pdf';
     status.classList.toggle('is-error', !!isError);
   }
 
+  /* ── Submit: hand the finished message to the visitor's mail app ── */
+  var actions = document.getElementById('cf-actions');
+  var openBtn = document.getElementById('cf-open');
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
 
     var firstInvalid = validate();
     if (firstInvalid) {
+      if (actions) actions.hidden = true;
       setStatus('Please fix the highlighted fields and try again.', true);
       firstInvalid.focus();
       return;
     }
 
-    var body = 'Name: ' + field('name').value.trim() +
-      '\nEmail: ' + field('email').value.trim() +
-      '\n\n' + field('message').value.trim();
-
-    var mailto = 'mailto:' + RECIPIENT +
-      '?subject=' + encodeURIComponent(field('subject').value.trim()) +
-      '&body=' + encodeURIComponent(body);
+    var name = field('name').value.trim();
+    var email = field('email').value.trim();
+    var subject = field('subject').value.trim();
+    var message = field('message').value.trim();
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + message;
 
     /* No email service is configured, so hand off to the visitor's mail app.
        Nothing is sent by this page — the status message says so. */
-    window.location.href = mailto;
-    setStatus('Your email app should now be open with the message ready to send. If nothing opened, email ' + RECIPIENT + ' directly.', false);
+    if (openBtn) {
+      openBtn.href = 'mailto:' + RECIPIENT +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+    }
+    if (actions) actions.hidden = false;
+
+    setStatus('Your message is ready. Your email app should open now — if it did not, tap “Open email app”.', false);
+
+    /* The click happens inside the submit gesture, so browsers allow the hand-off. */
+    if (openBtn) openBtn.click();
   });
 })();
