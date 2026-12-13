@@ -7,8 +7,9 @@
   <meta name="description" content="Balraj S Portfolio — AI Engineer, Designer & Creative Builder." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="sections.css" />
+  <link rel="stylesheet" href="home-00.css" />
 
   <style>
     /* ════════════════════════════════════════════
@@ -216,51 +217,8 @@
     body.sidebar-open #overlay { background: rgba(0,0,0,0.25); pointer-events: all; }
 
     /* ════════════════════════════════════════════
-       HERO SECTION
+       HOME 00 — styles live in home-00.css
     ════════════════════════════════════════════ */
-    #home {
-      position: relative;
-      z-index: 10;
-      width: 100vw;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      padding-left: 8vw;
-      scroll-snap-align: start;
-    }
-
-    .role-label {
-      font-family: 'Space Mono', monospace;
-      font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
-      color: rgba(180, 230, 195, 0.52);
-      display: flex; align-items: center; gap: 14px;
-      margin-bottom: 22px;
-    }
-    .role-label::before {
-      content: ''; width: 30px; height: 1px;
-      background: rgba(140, 255, 170, 0.65); flex-shrink: 0;
-    }
-
-    .name {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(58px, 8.5vw, 118px);
-      font-weight: 700; line-height: 1;
-      letter-spacing: -0.025em;
-      white-space: nowrap;
-      display: inline-flex; align-items: baseline;
-    }
-    .name .first { color: #cceedd; }
-    .name .last {
-      background: linear-gradient(135deg, #a8ffca 0%, #5fd492 55%, #2fa860 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-    }
-
-    .portfolio-tag {
-      margin-top: 12px;
-      font-family: 'Space Mono', monospace;
-      font-size: clamp(10px, 1.2vw, 13px); letter-spacing: 0.52em;
-      text-transform: uppercase; color: rgba(180, 230, 195, 0.40);
-    }
 
     /* ════════════════════════════════════════════
        ABOUT ME SECTION
@@ -587,34 +545,6 @@
     }
 
     /* ════════════════════════════════════════════
-       SCROLL INDICATOR between sections
-    ════════════════════════════════════════════ */
-    .scroll-indicator {
-      position: absolute;
-      bottom: 32px; left: 50%;
-      transform: translateX(-50%);
-      display: flex; flex-direction: column; align-items: center; gap: 6px;
-      cursor: pointer;
-      opacity: 0.5;
-      transition: opacity 0.2s;
-    }
-    .scroll-indicator:hover { opacity: 1; }
-    .scroll-indicator span {
-      font-family: 'Space Mono', monospace;
-      font-size: 8px; letter-spacing: 0.25em; text-transform: uppercase;
-      color: rgba(180,230,195,0.65);
-    }
-    .scroll-indicator .arrow {
-      width: 1px; height: 32px;
-      background: linear-gradient(to bottom, rgba(140,220,165,0.6), transparent);
-      animation: scrollPulse 1.8s ease-in-out infinite;
-    }
-    @keyframes scrollPulse {
-      0%, 100% { opacity: 0.3; transform: scaleY(0.8); }
-      50%       { opacity: 1;   transform: scaleY(1); }
-    }
-
-    /* ════════════════════════════════════════════
        SCROLL-TRIGGERED ANIMATIONS
     ════════════════════════════════════════════ */
     .fade-up {
@@ -749,22 +679,67 @@
   </aside>
 
   <!-- ═══════════════════════════════════════════
-       HERO SECTION — unchanged
+       HOME 00 — interactive 3D architecture
   ═══════════════════════════════════════════ -->
-  <main id="home" style="position:relative;z-index:10;width:100vw;height:100vh;display:flex;align-items:center;padding-left:8vw;scroll-snap-align:start;">
-    <div class="content">
-      <div class="role-label">Designer &amp; Creative Engineer</div>
-      <h1 class="name">
-        <span class="first">BALRAJ&nbsp;</span><span class="last">S</span>
-      </h1>
-      <div class="portfolio-tag">Portfolio</div>
+  <main id="home">
+    <header class="h00-header">
+      <a class="h00-brand" href="#home" aria-label="Balraj S — back to top">BALRAJ S<span class="h00-dot">.</span></a>
+      <nav class="h00-nav" aria-label="Hero navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="h00-hero">
+      <div class="h00-left">
+        <div class="h00-eyebrow">AI &amp; Backend Engineer</div>
+        <h1 class="h00-title">
+          <span>Software.</span>
+          <span>Systems.</span>
+          <span class="h00-red">Intelligence.</span>
+        </h1>
+        <p class="h00-desc">I build AI-powered applications and<br />reliable backend systems.</p>
+        <a class="h00-cta" href="#projects">Explore Projects <span class="h00-arrow" aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="h00-visual" id="h00-visual">
+        <div class="h00-canvas-wrap" id="h00-canvas-wrap">
+          <canvas id="h00-canvas" role="img" aria-label="Interactive 3D visualization of AI system architecture layers: AI, API, DATA and TOOLS."></canvas>
+          <div class="h00-loader" id="h00-loader">Initialising architecture</div>
+          <div class="h00-fallback" id="h00-fallback" hidden aria-hidden="true">
+            <div class="h00-fb-stack">
+              <div class="h00-fb-layer"></div>
+              <div class="h00-fb-layer"></div>
+              <div class="h00-fb-layer"></div>
+              <div class="h00-fb-layer"></div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="h00-labels" id="h00-labels" aria-label="Architecture layers">
+          <li class="h00-label" data-layer="0">
+            <span class="h00-label-head"><span class="h00-num">01</span><span class="h00-sep">/</span><span class="h00-name">AI</span></span>
+            <span class="h00-tech">LLMs · OpenAI · Mistral</span>
+          </li>
+          <li class="h00-label" data-layer="1">
+            <span class="h00-label-head"><span class="h00-num">02</span><span class="h00-sep">/</span><span class="h00-name">API</span></span>
+            <span class="h00-tech">Python · FastAPI · REST</span>
+          </li>
+          <li class="h00-label" data-layer="2">
+            <span class="h00-label-head"><span class="h00-num">03</span><span class="h00-sep">/</span><span class="h00-name">DATA</span></span>
+            <span class="h00-tech">PostgreSQL · Supabase · ChromaDB</span>
+          </li>
+          <li class="h00-label" data-layer="3">
+            <span class="h00-label-head"><span class="h00-num">04</span><span class="h00-sep">/</span><span class="h00-name">TOOLS</span></span>
+            <span class="h00-tech">LangChain · LangGraph · MCP</span>
+          </li>
+        </ul>
+      </div>
     </div>
 
-    <!-- Scroll down cue -->
-    <a class="scroll-indicator" href="#about" aria-label="Scroll to About Me">
-      <span>Scroll</span>
-      <div class="arrow"></div>
-    </a>
+    <div class="h00-rule" aria-hidden="true"></div>
   </main>
 
   <!-- ═══════════════════════════════════════════
@@ -1629,6 +1604,24 @@
       });
     }, { threshold: 0.4 });
     sections.forEach(s => scrollSpy.observe(s));
+  </script>
+
+  <!-- Home 00 — four-layer WebGL architecture -->
+  <script type="module" src="hero-3d.js"></script>
+  <script>
+    /* If the 3D module cannot initialise (no WebGL, blocked module),
+       reveal the designed CSS fallback instead of a blank stage. */
+    setTimeout(function () {
+      if (window.__h00Ready) return;
+      var canvas = document.getElementById('h00-canvas');
+      var loader = document.getElementById('h00-loader');
+      var fallback = document.getElementById('h00-fallback');
+      var labels = document.getElementById('h00-labels');
+      if (canvas) canvas.style.display = 'none';
+      if (loader) loader.classList.add('is-done');
+      if (fallback) { fallback.hidden = false; fallback.classList.add('is-on'); }
+      if (labels) { labels.classList.add('is-fallback'); labels.classList.add('is-ready'); }
+    }, 6000);
   </script>
 
   <!-- Contact cards config + form validation (no email service configured) -->
