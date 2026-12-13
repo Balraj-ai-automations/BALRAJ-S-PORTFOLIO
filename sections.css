@@ -941,6 +941,15 @@ a.contact-card:hover {
   border-color: rgba(179, 38, 30, 0.35);
   color: #8E1E18;
 }
+.form-status.is-success {
+  border-color: rgba(46, 125, 88, 0.35);
+  background: rgba(168, 213, 186, 0.38);
+  color: #1F5C43;
+}
+.form-submit:disabled {
+  opacity: 0.75;
+  cursor: progress;
+}
 .form-actions {
   display: flex;
   flex-wrap: wrap;
