@@ -328,6 +328,15 @@
 .h00-label.is-active .h00-name { color: var(--h00-red); }
 .h00-label.is-active .h00-tech { color: var(--h00-2); }
 
+/* Layer 04 carries a longer name: number on its own line, then the name */
+.h00-label--stack .h00-label-head { gap: 0; }
+.h00-label--stack .h00-name {
+  display: block;
+  font-size: 13px;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+}
+
 /* ── WebGL fallback (unsupported devices only) ── */
 .h00-fallback {
   position: absolute;
@@ -371,6 +380,7 @@
   .h00-visual { padding-right: calc(var(--h00-pad) + 106px); }
   .h00-labels { width: 102px; }
   .h00-name { font-size: 13px; }
+  .h00-label--stack .h00-name { font-size: 12px; }
   .h00-tech { font-size: 8px; max-width: 102px; }
   .h00-title { font-size: clamp(40px, min(6.6vw, 9.6vh), 88px); }
 }

@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════
    FourLayerArchitecture3D
    Real-time WebGL hero object for Home 00.
-   Four exploded platforms: AI · API · DATA · TOOLS.
+   Four exploded platforms: AI · API · DATA · FRAMEWORKS & PROTOCOLS.
    Built directly on Three.js (no build step in this repo).
 ════════════════════════════════════════════ */
 import * as THREE from './assets/three.module.min.js';
@@ -12,12 +12,12 @@ const PLATE_W = 2.0;
 const PLATE_D = 2.0;
 const PLATE_H = 0.16;
 
-/* AI, API, DATA, TOOLS — top to bottom */
+/* AI, API, DATA, FRAMEWORKS & PROTOCOLS — top to bottom */
 const LAYERS = [
   { name: 'AI',    y: 2.475,  start: 0.86 },
   { name: 'API',   y: 0.825,  start: 0.59 },
   { name: 'DATA',  y: -0.825, start: 0.32 },
-  { name: 'TOOLS', y: -2.475, start: 0.05 }
+  { name: 'FRAMEWORKS & PROTOCOLS', y: -2.475, start: 0.05 }
 ];
 
 const ASSEMBLY_DUR = 0.85;
