@@ -956,6 +956,7 @@ a.contact-card:hover {
   gap: 10px;
   margin-top: 12px;
 }
+.form-actions[hidden] { display: none; }
 .form-action {
   display: inline-flex;
   align-items: center;
