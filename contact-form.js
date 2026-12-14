@@ -10,13 +10,11 @@ var LINKEDIN_URL = 'https://www.linkedin.com/in/balraj-s-ai/';
 var GITHUB_URL = 'https://github.com/Balraj-ai-automations';
 var RESUME_URL = 'assets/Balraj-S-Resume.pdf';
 
-/* ── Form delivery endpoint ──
-   Create a free form at https://formspree.io (New form → Form → copy the
-   endpoint, it looks like https://formspree.io/f/abcdwxyz) and paste it below.
-   Formspree emails every submission to the account address and the endpoint is
+/* ── Form delivery endpoint (Formspree) ──
+   Every submission is emailed to the Formspree account address. The endpoint is
    public, so it is safe in this file.
    While it is empty, the form falls back to opening the visitor's mail app. */
-var CONTACT_ENDPOINT = '';
+var CONTACT_ENDPOINT = 'https://formspree.io/f/xoewddoy';
 
 (function () {
   'use strict';
