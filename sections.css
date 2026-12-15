@@ -1108,3 +1108,138 @@ a.contact-card:hover {
     transition: none !important;
   }
 }
+
+/* ── Internship certificates ── */
+.cert-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 9px 15px;
+  border-radius: 9px;
+  border: 1px solid rgba(49, 85, 255, 0.35);
+  background: rgba(49, 85, 255, 0.06);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cobalt);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.cert-btn svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cert-btn:hover,
+.cert-btn:focus-visible {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #FFFFFF;
+}
+
+body.cert-open { overflow: hidden; }
+
+.cert-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(20, 22, 28, 0.72);
+}
+.cert-modal[hidden] { display: none; }
+.cert-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(960px, 100%);
+  max-height: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  background: #FFFCF2;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+.cert-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cert-modal-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--charcoal);
+}
+.cert-modal-close {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(32, 32, 32, 0.18);
+  background: transparent;
+  color: var(--charcoal);
+  font-size: 13px;
+  cursor: pointer;
+}
+.cert-modal-close:hover,
+.cert-modal-close:focus-visible {
+  border-color: var(--cobalt);
+  color: var(--cobalt);
+}
+.cert-modal-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 160px);
+  object-fit: contain;
+  border-radius: 10px;
+  border: 1px solid rgba(32, 32, 32, 0.08);
+  background: #FFFFFF;
+}
+
+/* ── Email card: address + copy ── */
+.contact-card-email {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.contact-card-email a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact-card-email a:hover { text-decoration: underline; }
+.copy-email {
+  padding: 4px 9px;
+  border-radius: 20px;
+  border: 1px solid rgba(49, 85, 255, 0.35);
+  background: rgba(49, 85, 255, 0.06);
+  font-family: 'Space Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  cursor: pointer;
+}
+.copy-email:hover,
+.copy-email:focus-visible {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: #FFFFFF;
+}
+.copy-email.is-copied {
+  background: rgba(46, 125, 88, 0.14);
+  border-color: rgba(46, 125, 88, 0.4);
+  color: #1F5C43;
+}

@@ -903,6 +903,7 @@
             <h3 class="skill-title">Programming</h3>
             <ul class="chip-list">
               <li class="chip">Python</li>
+              <li class="chip">SQL</li>
             </ul>
           </article>
 
@@ -936,6 +937,7 @@
               <li class="chip">RAG</li>
               <li class="chip">AI Agents</li>
               <li class="chip">Tool Calling</li>
+              <li class="chip">MCP</li>
             </ul>
           </article>
 
@@ -963,6 +965,7 @@
             <h3 class="skill-title">Databases &amp; Retrieval</h3>
             <ul class="chip-list">
               <li class="chip">ChromaDB</li>
+              <li class="chip">SQL</li>
               <li class="chip">Vector Search</li>
               <li class="chip">Metadata Management</li>
             </ul>
@@ -994,6 +997,7 @@
             <div class="stack-label">Build</div>
             <ul class="chip-list">
               <li class="chip">Python</li>
+              <li class="chip">SQL</li>
               <li class="chip">FastAPI</li>
               <li class="chip">REST APIs</li>
             </ul>
@@ -1006,6 +1010,7 @@
               <li class="chip">RAG</li>
               <li class="chip">LangChain</li>
               <li class="chip">LangGraph</li>
+              <li class="chip">MCP</li>
             </ul>
           </div>
 
@@ -1057,6 +1062,10 @@
             <li class="chip">Claude</li>
             <li class="chip">Hands-on AI Exercises</li>
           </ul>
+          <button type="button" class="cert-btn" data-cert="assets/certificate-bharat-unnati.png" data-cert-title="Bharat Unnati AI Fellowship — Certificate">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.6 13.4L7 22l5-2.6L17 22l-1.6-8.6"/></svg>
+            View Certificate
+          </button>
         </article>
 
         <article class="exp-card fade-up fade-up-delay-4">
@@ -1076,6 +1085,10 @@
             <li class="chip">Testing and Deployment Concepts</li>
             <li class="chip">AI-Assisted Software Development</li>
           </ul>
+          <button type="button" class="cert-btn" data-cert="assets/certificate-sdlc-ai.jpg" data-cert-title="SDLC + AI — Certificate">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M8.6 13.4L7 22l5-2.6L17 22l-1.6-8.6"/></svg>
+            View Certificate
+          </button>
         </article>
 
         <article class="exp-card fade-up fade-up-delay-5">
@@ -1239,7 +1252,6 @@
               <div class="pc-cat">AI Document Intelligence</div>
               <h3 class="pc-name">Decoda</h3>
             </div>
-            <span class="status-pill">In Progress</span>
           </div>
 
           <p class="pc-desc">
@@ -1287,6 +1299,7 @@
           </div>
 
           <div class="pc-links">
+            <a class="pc-link" href="https://app.notion.com/p/Decoda-Multilingual-Document-Intelligence-361765cfe6148004acb3ef4795907c8a?source=copy_link" target="_blank" rel="noopener">Documentation <span aria-hidden="true">↗</span></a>
             <a class="pc-link" href="https://github.com/Balraj-ai-automations/decoda" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
             <a class="pc-link" href="https://decoda-turo.vercel.app/" target="_blank" rel="noopener">Live Demo <span aria-hidden="true">↗</span></a>
           </div>
@@ -1452,14 +1465,17 @@
 
         <div class="contact-cards">
 
-          <a class="contact-card fade-up fade-up-delay-3" href="mailto:balarajsrinivas03@gmail.com">
+          <div class="contact-card fade-up fade-up-delay-3">
             <div class="contact-card-icon">
               <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div class="contact-card-title">Email</div>
             <div class="contact-card-desc">Drop me an email. I'd be happy to connect.</div>
-            <div class="contact-card-action">balarajsrinivas03@gmail.com</div>
-          </a>
+            <div class="contact-card-action contact-card-email">
+              <a href="mailto:balrajsrinivas01@gmail.com">balrajsrinivas01@gmail.com</a>
+              <button type="button" class="copy-email" data-copy="balrajsrinivas01@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+          </div>
 
           <div class="contact-card is-disabled fade-up fade-up-delay-3" data-contact="linkedin" aria-disabled="true">
             <div class="contact-card-icon">
@@ -1527,7 +1543,7 @@
             <p class="form-status" id="cf-status" role="status" aria-live="polite" hidden></p>
 
             <div class="form-actions" id="cf-actions" hidden>
-              <a class="form-action" id="cf-open" href="mailto:balarajsrinivas03@gmail.com" target="_blank" rel="noopener">Email me directly</a>
+              <a class="form-action" id="cf-open" href="mailto:balrajsrinivas01@gmail.com" target="_blank" rel="noopener">Email me directly</a>
             </div>
 
             <p class="form-hint">This opens your email app with the message ready to send — nothing is sent from this page.</p>
@@ -1625,8 +1641,21 @@
     }, 6000);
   </script>
 
+  <!-- Certificate lightbox -->
+  <div class="cert-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-body">
+      <div class="cert-modal-head">
+        <div class="cert-modal-title" id="cert-modal-title">Certificate</div>
+        <button type="button" class="cert-modal-close" aria-label="Close certificate">✕</button>
+      </div>
+      <img class="cert-modal-img" id="cert-modal-img" alt="" />
+    </div>
+  </div>
+
   <!-- Contact cards config + form validation (no email service configured) -->
   <script src="contact-form.js" defer></script>
+  <script src="certificate-modal.js" defer></script>
+  <script src="contact-email.js" defer></script>
 
 </body>
 </html>
