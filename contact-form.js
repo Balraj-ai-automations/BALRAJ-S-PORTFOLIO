@@ -14,7 +14,7 @@ var RESUME_URL = 'assets/Balraj-S-Resume.pdf';
    Every submission is emailed to the Formspree account address. The endpoint is
    public, so it is safe in this file.
    While it is empty, the form falls back to opening the visitor's mail app. */
-var CONTACT_ENDPOINT = 'https://formspree.io/f/xoewddoy';
+var CONTACT_ENDPOINT = 'https://formspree.io/f/xoewwnqj';
 
 (function () {
   'use strict';
@@ -56,7 +56,7 @@ var CONTACT_ENDPOINT = 'https://formspree.io/f/xoewddoy';
   if (!form) return;
 
   var status = document.getElementById('cf-status');
-  var RECIPIENT = 'balarajsrinivas03@gmail.com';
+  var RECIPIENT = 'balrajsrinivas01@gmail.com';
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   var rules = {
